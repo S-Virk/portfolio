@@ -17,7 +17,7 @@ name: Sahai Virk
 headline: "MECHANICAL ENGINEERING · NORTHEASTERN UNIVERSITY · CLASS OF 2029"
 description: >- # ABOUT ME - replace the line below with your own. Keep it indented two spaces.
 
-Hi, I'm a Mechanical Engineering student at Northeastern University interested in engineering design, electronics, programming, and hands-on problem-solving. Through coursework, personal projects, and extracurricular activities, I've developed skills in CAD, prototyping, circuit assembly, and programming. This portfolio highlights some of my projects and technical experience.
+>-Hi, I'm a Mechanical Engineering student at Northeastern University interested in engineering design, electronics, programming, and hands-on problem-solving. Through coursework, personal projects, and extracurricular activities, I've developed skills in CAD, prototyping, circuit assembly, and programming. This portfolio highlights some of my projects and technical experience.
 
 # Profile image - upload your photo to assets/images/profile-image/ named avatar.jpeg (replaces the placeholder)
 profile_image: ./assets/images/profile-image/avatar.jpeg
