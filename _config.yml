@@ -28,7 +28,7 @@ resume-url: /portfolio/assets/resume/resume.pdf
 # External links - shows as small icons next to your name. Enter only the end of the link.
 # Icons with empty entries won't appear.
 external-links:
-  linkedin: https://www.linkedin.com/in/sahai-virk-a3a527309            # your LinkedIn slug, e.g. sahai-virk-a3a527309  (https://www.linkedin.com/in/{slug})
+  linkedin: sahai-virk-a3a527309           # your LinkedIn slug, e.g. sahai-virk-a3a527309  (https://www.linkedin.com/in/{slug})
   github: S-Virk       # https://github.com/{slug}
   stackoverflow:       # https://stackoverflow.com/users/{slug}
   medium:              # https://medium.com/@{slug}
