@@ -1,0 +1,126 @@
+# Welcome to Jekyll!
+#
+# This config file is meant for settings that affect your whole blog, values
+# which you are expected to set up once and rarely edit after that.
+
+# Main Page Setup
+
+title: "Sahai Virk | Engineering Portfolio" # This is what shows up in the tab of the browser
+
+# This site lives at https://s-virk.github.io/portfolio/ - keep these two lines as they are
+url: "https://s-virk.github.io"
+baseurl: "/portfolio"
+
+
+
+# Hero Section
+name: Sahai Virk
+headline: "Mechanical Engineering · Northeastern University · Class of 2029"
+description: >- # dont remove this line. this will ignore all new lines until the next section
+  I'm a mechanical engineering student at Northeastern University. I build hands-on
+  hardware, have assisted in two research labs, and lead hands-on science activities
+  at Boston’s Museum of Science.
+
+# Place your profile image in /assets/images/profile-image/folder and edit the file name
+profile_image: ./assets/images/profile-image/avatar.jpeg
+
+
+# Link your resume
+# You can place your resume in assets/resume/{resume.pdf or add external link such as pdf saved in google drive
+resume-url: /portfolio/assets/resume/resume.pdf
+
+
+# Set up external links - this will show up as small icons next to your name.
+
+external-links:    # input only your own url slug. The icons with missing entries will not appear.
+  linkedin: sahai-virk-a3a527309    # https://www.linkedin.com/in/{your url slug}
+  github: S-Virk    # https://github.com/{your url slug}
+  stackoverflow:      # https://stackoverflow.com/users/{your url slug}
+  medium:            # https://medium.com/@{your url slug}
+  x-twitter:   # https://x.com/{your url slug}
+  threads:            # https://threads.net/@{your url slug}
+  instragram:       # https://instagram.com/{your url slug}
+  youtube:           # https://youtube.com/@{your url slug}
+  discord:            # https://discord.com/users/{your url slug}
+  bluesky:           # https://bsky.app/profile/{your url slug}
+
+
+# Skills Section - Add the list of your Skills by categories/tools. The indentation for each level needs to be precise.
+skills:
+  - category: Design & Fabrication
+    tools:
+    - AutoCAD
+    - Laser cutting
+    - 3D printing
+    - Physical prototyping
+    - Circuit assembly
+  - category: Electronics & Programming
+    tools:
+    - Raspberry Pi Pico
+    - MicroPython
+    - Python
+    - MATLAB
+    - R
+    - GDScript (Godot)
+    - I2C
+    - Sensor integration
+  - category: Laboratory
+    tools:
+    - Sample preparation
+    - C. elegans plating
+    - Mass spectrometry
+    - Gel electrophoresis
+  - category: Languages
+    tools:
+    - English (native)
+    - Punjabi (native)
+    - Hindi (advanced)
+    - Spanish (intermediate)
+
+
+# Contact Form Setup. Setup an account and copy over the key. When someone fills out the form, it will be received in your email.
+formspree-key:   https://formspree.io/f/{8-digit key}
+
+
+
+# Active theme (Updatethis to switch themes). Make sure to keep the indentation the samne.
+colors:
+  text: "#1b2024"
+  border: "#c3cace"
+  link: "#1e5ea6"
+  highlight: "#b8401a"
+  background: "#ffffff"
+  light_background: "#f2f4f3"
+
+
+
+
+
+
+#########################################################################################################
+# Build settings for the site. Editing the below may cause the site to malfunction.
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:path/
+
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: 'highlight'
+    span:
+      line_numbers: false
+    block:
+      line_numbers: false
+      start_line: 1
+      indent: 0
+
+plugins:
+  - jekyll-feed
+
+include:
+  - _projects
