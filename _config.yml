@@ -12,49 +12,45 @@ url: "https://s-virk.github.io"
 baseurl: "/portfolio"
 
 
-
 # Hero Section
 name: Sahai Virk
-headline: "Mechanical Engineering · Northeastern University · Class of 2029"
-description: >- # dont remove this line. this will ignore all new lines until the next section
-  I'm a mechanical engineering student at Northeastern University. I build hands-on
-  hardware, have assisted in two research labs, and lead hands-on science activities
-  at Boston’s Museum of Science.
+headline: "MECHANICAL ENGINEERING · NORTHEASTERN UNIVERSITY · CLASS OF 2029"
+description: >- # ABOUT ME - replace the line below with your own. Keep it indented two spaces.
+  [About me: write a few sentences about yourself here.]
 
-# Place your profile image in /assets/images/profile-image/folder and edit the file name
+# Profile image - upload your photo to assets/images/profile-image/ named avatar.jpeg (replaces the placeholder)
 profile_image: ./assets/images/profile-image/avatar.jpeg
 
 
-# Link your resume
-# You can place your resume in assets/resume/{resume.pdf or add external link such as pdf saved in google drive
+# Resume - upload your resume to assets/resume/ named resume.pdf, or paste a Google Drive link here instead
 resume-url: /portfolio/assets/resume/resume.pdf
 
 
-# Set up external links - this will show up as small icons next to your name.
+# External links - shows as small icons next to your name. Enter only the end of the link.
+# Icons with empty entries won't appear.
+external-links:
+  linkedin:            # your LinkedIn slug, e.g. sahai-virk-a3a527309  (https://www.linkedin.com/in/{slug})
+  github: S-Virk       # https://github.com/{slug}
+  stackoverflow:       # https://stackoverflow.com/users/{slug}
+  medium:              # https://medium.com/@{slug}
+  x-twitter:           # https://x.com/{slug}
+  threads:             # https://threads.net/@{slug}
+  instragram:          # https://instagram.com/{slug}
+  youtube:             # https://youtube.com/@{slug}
+  discord:             # https://discord.com/users/{slug}
+  bluesky:             # https://bsky.app/profile/{slug}
 
-external-links:    # input only your own url slug. The icons with missing entries will not appear.
-  linkedin: sahai-virk-a3a527309    # https://www.linkedin.com/in/{your url slug}
-  github: S-Virk    # https://github.com/{your url slug}
-  stackoverflow:      # https://stackoverflow.com/users/{your url slug}
-  medium:            # https://medium.com/@{your url slug}
-  x-twitter:   # https://x.com/{your url slug}
-  threads:            # https://threads.net/@{your url slug}
-  instragram:       # https://instagram.com/{your url slug}
-  youtube:           # https://youtube.com/@{your url slug}
-  discord:            # https://discord.com/users/{your url slug}
-  bluesky:           # https://bsky.app/profile/{your url slug}
 
-
-# Skills Section - Add the list of your Skills by categories/tools. The indentation for each level needs to be precise.
+# Skills Section - the indentation for each level needs to be precise.
 skills:
-  - category: Design & Fabrication
+  - category: Design & fabrication
     tools:
     - AutoCAD
     - Laser cutting
     - 3D printing
     - Physical prototyping
     - Circuit assembly
-  - category: Electronics & Programming
+  - category: Electronics & programming
     tools:
     - Raspberry Pi Pico
     - MicroPython
@@ -62,7 +58,7 @@ skills:
     - MATLAB
     - R
     - GDScript (Godot)
-    - I2C
+    - I²C
     - Sensor integration
   - category: Laboratory
     tools:
@@ -70,6 +66,13 @@ skills:
     - C. elegans plating
     - Mass spectrometry
     - Gel electrophoresis
+  - category: Engineering interests
+    tools:
+    - Product development
+    - Mechanical design
+    - Rapid prototyping
+    - Embedded electronics
+    - Research and experimentation
   - category: Languages
     tools:
     - English (native)
@@ -78,23 +81,18 @@ skills:
     - Spanish (intermediate)
 
 
-# Contact Form Setup. Setup an account and copy over the key. When someone fills out the form, it will be received in your email.
+# Contact Form - sign up at formspree.io, create a form, and paste your endpoint here.
 formspree-key:   https://formspree.io/f/{8-digit key}
 
 
-
-# Active theme (Updatethis to switch themes). Make sure to keep the indentation the samne.
+# Colors - matched to your portfolio document
 colors:
-  text: "#1b2024"
-  border: "#c3cace"
-  link: "#1e5ea6"
-  highlight: "#b8401a"
+  text: "#1f2a33"
+  border: "#c9d6df"
+  link: "#2d6689"
+  highlight: "#13283f"
   background: "#ffffff"
-  light_background: "#f2f4f3"
-
-
-
-
+  light_background: "#e9f0f4"
 
 
 #########################################################################################################
