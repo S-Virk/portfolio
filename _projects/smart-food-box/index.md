@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Portable Smart Food Storage Box
-description: An insulated, bike-mounted food storage prototype that displays internal temperature and tracks lid opening and closing events.
+description: An insulated, bike-mounted food storage prototype that displays internal temperature and tracks lid open/close events. 
 skills:
   - AutoCAD
   - Laser cutting
@@ -17,7 +17,7 @@ main-image: /box-top.jpg
 Fall 2026
 
 #### Primary contribution
-Contributed to the design, fabrication, electronics integration, and technical documentation; lead author of the project report.
+Contributed to design, fabrication, electronics integration, and technical documentation; led the [project report](https://docs.google.com/document/d/1ka_LA4UconZPmAPdxjg1nwi9hvaP6E4z/edit?usp=sharing&ouid=110529113237137007937&rtpof=true&sd=true)){:target="_blank"}.
 
 ### PROJECT AT A GLANCE
 
@@ -30,7 +30,8 @@ Contributed to the design, fabrication, electronics integration, and technical d
 ## 01 DESIGN DEVELOPMENT
 
 ### Problem definition and concept selection
-Bike and scooter couriers transport food for extended periods. Checking food conditions by opening the container releases heat and requires the rider to stop and inspect the contents. The project explored a compact insulated enclosure that could provide temperature information without opening the lid.
+Bike and scooter couriers transport food for extended periods. Checking food conditions by opening the container releases heat and requires the rider to stop and inspect the contents. The project explored a compact insulated enclosure that could provide temperature information without opening the lid. The box also counts each time the lid is opened and closed, so customers can see how many times the box was accessed during delivery and spot possible tampering.
+
 
 | **CONCEPT 01** | **CONCEPT 02** | **CONCEPT 03** |
 |---|---|---|
