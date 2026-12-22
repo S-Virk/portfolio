@@ -18,20 +18,20 @@ Overall shape based on the [Odin Makes](https://www.youtube.com/odinmakes){:targ
 
 ### AT A GLANCE
 
-| **~5 ft 2 in** | **PVC** | **6 & 10 mm** | **3D printed** |
-|:---:|:---:|:---:|:---:|
-| Overall length | Internal frame | EVA foam layers | Shoulder guard |
+| **~5 ft 2 in** | **$40apx** | **3D printed** |
+|:---:|:---:|:---:|
+| Overall length | Cost | Shoulder guard |
 
 ---
 
 ## The challenge
-A sword this size has to look like solid metal while staying light, rigid and balanced enough to hold. That meant planning the internal structure and the weight distribution, not just the outside shape.
+The Buster Sword from Final Fantasy is notoriously huge. A sword this size has to look like solid metal while staying light, rigid, and balanced enough to hold. The materia slots (the holes in the blade) also create structural weak points; this meant planning the internal structure and weight distribution, not just the outside shape. 
 
 ## Design and template
-I started from a full-size printed template for the sword’s overall shape. Because I built it differently from the template’s method, with a PVC frame and layered materials, I adapted the design throughout rather than following the template exactly.
+I started from a full-size printed template (design by Odin Makes) for the sword’s overall shape. Because I built it differently from the template’s method, with a PVC frame and  varying layered materials, I adapted the design throughout.
 
 {% include image-gallery.html images="template.jpg" height="420" %}
-<span style="font-size: 13px">The full-size template laid out at the makerspace.</span>
+<span style="font-size: 13px">The full-size template laid out at the EXP makerspace.</span>
 
 ## Structure
 - **Frame:** PVC pipe forms the spine and handle, cut to length on a bandsaw.
@@ -50,11 +50,16 @@ I started from a full-size printed template for the sword’s overall shape. Bec
 <span style="font-size: 13px">The foam-covered blade and crossguard during assembly.</span>
 
 ## Solving the balance problem
-A long blade makes a sword tip-heavy. I weighted the pommel with rocks, sealed them inside cardboard, and skimmed it with foam so it works as a counterweight.
+Building a prop this size came with several challenges, particularly around weight, structural support, and handling.
+Weight distribution: The long blade made the sword tip-heavy. I weighted the pommel with rocks, sealed them inside cardboard, and covered it with foam to act as a counterweight.
+Structural support: The materia slots created openings in the blade that I had to account for when layering the foam. The PVC frame helped provide additional support and rigidity.
+Carrying: Because of the sword's size and weight, I made a simple back harness using a belt, allowing the sword to rest against my back when not in use.
+Material compatibility: Using PVC, cardboard, vinyl, and EVA foam meant adapting the construction process to accommodate the different materials and how they attached to one another.
+
 
 ## Armor pieces
-- **Shoulder guard:** fully 3D printed. I sliced it in PrusaSlicer, scaled to 70% with 20% infill and supports.
-- **Gauntlet:** EVA foam built around a clamp, with 3D-printed screw details, then spray painted.
+- **Shoulder guard:** fully 3D printed. I sliced it in PrusaSlicer, scaled it to 70%, and set it to 20% infill with supports.
+- **Gauntlet:** EVA foam built around a clamp, with 3D-printed screw details, then spray-painted.
 
 {% include image-gallery.html images="slicer.jpg, shoulder-print.jpg" height="360" %}
 <span style="font-size: 13px">The shoulder guard in the slicer (left) and fresh off the printer with supports still attached (right).</span>
@@ -65,14 +70,15 @@ Bandsaw, drill, 3D printer, hand saws, X-Acto knives, box cutters, soldering iro
 ## Result
 
 {% include image-gallery.html images="finished.jpg" height="480" %}
-<span style="font-size: 13px">The finished sword with the gauntlet, shoulder guard and gloves.</span>
+<span style="font-size: 13px">The finished sword with the gauntlet, shoulder guard, and gloves.</span>
 
-{% comment %}
-OPTIONAL - copy above this block and fill in, or delete:
+
 
 ## What I learned
-- Lesson one
-- Lesson two
+-Working with multiple materials required adapting construction methods to how each material behaved.
+-Building a prop of this size required planning ahead and changing the design as different challenges came up during construction.
+-Starting with an existing template provided a useful foundation, but I had to adapt the construction to fit my materials, tools, and approach.
+-Gained hands-on experience with full-scale fabrication, material selection, 3D printing, foam fabrication, and assembling components made through different processes.
 
-Time: about [X] hours | Cost: about $[X] | Weight: about [X] lb
-{% endcomment %}
+Time: about 50 hours | Cost: about $40 | Weight: about 13 lb
+
