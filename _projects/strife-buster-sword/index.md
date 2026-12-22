@@ -18,9 +18,9 @@ I wanted to make a full-scale Buster Sword replica and other armor components fo
 
 ### AT A GLANCE
 
-| **~5 ft 2 in** | **13lb** | **Apx $40** | **Apx 50 hours** |
+| **Overall length** | **Weight** | **Cost** | **| Time** |
 |:---:|:---:|:---:|:---:|
-| Overall length | Weight | Cost | Time |
+| ~5 ft 2 in | ~13lb | Apx $40 Apx 50 hours |
 
 ---
 
