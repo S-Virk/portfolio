@@ -80,5 +80,4 @@ Bandsaw, drill, 3D printer, hand saws, X-Acto knives, box cutters, soldering iro
 - Starting with an existing template provided a useful foundation, but I had to adapt the construction to fit my materials, tools, and approach.
 - Gained hands-on experience with full-scale fabrication, material selection, 3D printing, foam fabrication, and assembling components made through different processes.
 
-Time: about 50 hours | Cost: about $40 | Weight: about 13 lb
 
