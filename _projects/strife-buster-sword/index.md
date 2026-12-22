@@ -50,7 +50,7 @@ I started from a full-size printed template (designed by [Odin Makes](https://ww
 <span style="font-size: 13px">The foam-covered blade and crossguard during assembly.</span>
 
 ## Challenges and solutions
-- Building a prop this size came with several challenges, particularly around weight, structural support, and handling.
+Building a prop this size came with several challenges, particularly around weight, structural support, and handling.
 - Weight distribution: The long blade made the sword tip-heavy. I weighted the pommel with rocks, sealed them inside cardboard, and covered it with foam to act as a counterweight.
 - Structural support: The materia slots created openings in the blade that I had to account for when creating the PVC frame and layering the foam. This led to a PVC frame with a central "box" shape and snug cardboard + foam layering for the area surrounding the materia slots
 - Carrying: Because of the sword's size and weight, I made a simple back harness using a belt, allowing the sword to rest against my back when not in use.
