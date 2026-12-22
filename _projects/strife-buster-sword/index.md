@@ -36,25 +36,25 @@ I started from a full-size printed template (designed by [Odin Makes](https://ww
 ## Structure
 - **Frame:** PVC pipe forms the spine and handle, cut to length on a bandsaw.
 - **Non-blade side:** cardboard pieces built up around the frame, then wrapped in vinyl so the surface stays smooth under the foam. The crossguard is also cardboard covered in foam.
-- **Blade:** pure EVA foam.
+- **Blade:** pure EVA (ethylene-vinyl acetate) foam.
 
 {% include image-gallery.html images="cardboard-parts.jpg, pvc-frame.jpg" height="380" %}
 <span style="font-size: 13px">Cardboard parts cut from the template (left); the PVC frame and vinyl-wrapped section laid over the template (right).</span>
 
 ## Foam, details and finish
-- Layered **6 mm and 10 mm EVA foam**, joined with contact cement and some hot glue.
+- Layered 6 mm and 10 mm EVA foam, joined with contact cement and some hot glue.
 - Surface details either skimmed on with thin foam or burned in with a soldering iron.
 - Spray painted black and silver over a gray undertone, with a leather-wrapped handle.
 
 {% include image-gallery.html images="foam-assembly.jpg" height="380" %}
 <span style="font-size: 13px">The foam-covered blade and crossguard during assembly.</span>
 
-## Solving the balance problem
-Building a prop this size came with several challenges, particularly around weight, structural support, and handling.
-Weight distribution: The long blade made the sword tip-heavy. I weighted the pommel with rocks, sealed them inside cardboard, and covered it with foam to act as a counterweight.
-Structural support: The materia slots created openings in the blade that I had to account for when layering the foam. The PVC frame helped provide additional support and rigidity.
-Carrying: Because of the sword's size and weight, I made a simple back harness using a belt, allowing the sword to rest against my back when not in use.
-Material compatibility: Using PVC, cardboard, vinyl, and EVA foam meant adapting the construction process to accommodate the different materials and how they attached to one another.
+## Challenges and solutions
+- Building a prop this size came with several challenges, particularly around weight, structural support, and handling.
+- Weight distribution: The long blade made the sword tip-heavy. I weighted the pommel with rocks, sealed them inside cardboard, and covered it with foam to act as a counterweight.
+- Structural support: The materia slots created openings in the blade that I had to account for when creating the PVC frame and layering the foam. This led to a PVC frame with a central "box" shape and snug cardboard + foam layering for the area surrounding the materia slots
+- Carrying: Because of the sword's size and weight, I made a simple back harness using a belt, allowing the sword to rest against my back when not in use.
+- Material compatibility: Using PVC, cardboard, vinyl, and EVA foam meant adapting the construction process to accommodate the different materials and how they attached to one another.
 
 
 ## Armor pieces
