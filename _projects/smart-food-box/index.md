@@ -17,7 +17,7 @@ main-image: /box-top.jpg
 Fall 2026
 
 #### Primary contribution
-Contributed to design, fabrication, electronics integration, and technical documentation; led the [project report](https://docs.google.com/document/d/1ka_LA4UconZPmAPdxjg1nwi9hvaP6E4z/edit?usp=sharing&ouid=110529113237137007937&rtpof=true&sd=true)){:target="_blank"}.
+Contributed to design, fabrication, electronics integration, and technical documentation; led the [project report](https://docs.google.com/document/d/1ka_LA4UconZPmAPdxjg1nwi9hvaP6E4z/edit?usp=sharing&ouid=110529113237137007937&rtpof=true&sd=true){:target="_blank"}.
 
 ### PROJECT AT A GLANCE
 
