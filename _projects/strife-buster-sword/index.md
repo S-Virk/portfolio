@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Buster Sword Prop Build
-description: A 5 ft 2 in replica of the Buster Sword from Final Fantasy VII, built on a PVC frame with cardboard, vinyl and layered EVA foam, plus a 3D-printed shoulder guard and an EVA foam gauntlet.
+description: A 5 ft 2 in Buster Sword replica from Final Fantasy VII, built with a PVC frame, cardboard, vinyl, and layered EVA foam, alongside a 3D-printed shoulder guard and EVA foam gauntlet.
 skills:
   - EVA foam fabrication
   - 3D printing
@@ -16,11 +16,11 @@ order: 2
 #### Personal project
 I wanted to make a full-scale Buster Sword replica and other armor components for Cloud Strife from Final Fantasy VII. I intended to use it for conventions and other cosplay events. This project features multi-material fabrication and construction, 3D printing, and hands-on prop design and assembly. 
 
-### AT A GLANCE
+#### At a glance
 
-| **Overall length** | **Weight** | **Cost** | **| Time** |
+| **Overall length** | **Weight** | **Cost** | **Time** |
 |:---:|:---:|:---:|:---:|
-| ~5 ft 2 in | ~13lb | Apx $40 Apx 50 hours |
+| ~5 ft 2 in | ~13lb | Apx $40 | Apx 50 hours |
 
 ---
 
