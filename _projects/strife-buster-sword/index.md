@@ -14,13 +14,13 @@ order: 2
 ---
 
 #### Personal project
-I wanted to make a full-scale Buster Sword replica and other armor components for Cloud Strife from Final Fantasy VII. This project features multi-material fabrication and construction, 3D printing, and hands-on prop design and assembly. 
+I wanted to make a full-scale Buster Sword replica and other armor components for Cloud Strife from Final Fantasy VII. I intended to use it for conventions and other cosplay events. This project features multi-material fabrication and construction, 3D printing, and hands-on prop design and assembly. 
 
 ### AT A GLANCE
 
-| **~5 ft 2 in** | **$40apx** | **3D printed** |
-|:---:|:---:|:---:|
-| Overall length | Cost | Shoulder guard |
+| **~5 ft 2 in** | **13lb** | **Apx $40** | **Apx 50 hours** |
+|:---:|:---:|:---:|:---:|
+| Overall length | Weight | Cost | Time |
 
 ---
 
