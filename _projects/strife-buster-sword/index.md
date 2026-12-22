@@ -14,7 +14,7 @@ order: 2
 ---
 
 #### Personal project
-Overall shape based on the [Odin Makes](https://www.youtube.com/odinmakes){:target="_blank"} Buster Sword template.
+I wanted to make a full-scale Buster Sword replica and other armor components for Cloud Strife from Final Fantasy VII. This project features multi-material fabrication and construction, 3D printing, and hands-on prop design and assembly. 
 
 ### AT A GLANCE
 
@@ -25,10 +25,10 @@ Overall shape based on the [Odin Makes](https://www.youtube.com/odinmakes){:targ
 ---
 
 ## The challenge
-The Buster Sword from Final Fantasy is notoriously huge. A sword this size has to look like solid metal while staying light, rigid, and balanced enough to hold. The materia slots (the holes in the blade) also create structural weak points; this meant planning the internal structure and weight distribution, not just the outside shape. 
+The Buster Sword from Final Fantasy is notoriously huge. A sword this size has to look like solid metal while staying light, rigid, and balanced enough to hold. The materia slots (the holes in the blade) also create structural weak points, so I had to plan the internal structure and weight distribution, not just the outside shape. 
 
 ## Design and template
-I started from a full-size printed template (design by Odin Makes) for the sword’s overall shape. Because I built it differently from the template’s method, with a PVC frame and  varying layered materials, I adapted the design throughout.
+I started from a full-size printed template (designed by [Odin Makes](https://www.youtube.com/odinmakes){:target="_blank"}) for the sword’s overall shape. Because I built it differently from the template’s method, with a PVC frame and  varying layered materials, I adapted the design throughout.
 
 {% include image-gallery.html images="template.jpg" height="420" %}
 <span style="font-size: 13px">The full-size template laid out at the EXP makerspace.</span>
@@ -75,10 +75,10 @@ Bandsaw, drill, 3D printer, hand saws, X-Acto knives, box cutters, soldering iro
 
 
 ## What I learned
--Working with multiple materials required adapting construction methods to how each material behaved.
--Building a prop of this size required planning ahead and changing the design as different challenges came up during construction.
--Starting with an existing template provided a useful foundation, but I had to adapt the construction to fit my materials, tools, and approach.
--Gained hands-on experience with full-scale fabrication, material selection, 3D printing, foam fabrication, and assembling components made through different processes.
+- Working with multiple materials required adapting construction methods to how each material behaved.
+- Building a prop of this size required planning ahead and changing the design as different challenges came up during construction.
+- Starting with an existing template provided a useful foundation, but I had to adapt the construction to fit my materials, tools, and approach.
+- Gained hands-on experience with full-scale fabrication, material selection, 3D printing, foam fabrication, and assembling components made through different processes.
 
 Time: about 50 hours | Cost: about $40 | Weight: about 13 lb
 
